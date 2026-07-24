@@ -146,7 +146,7 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://moviebangla.tv/wp-content/uploads/2024/06/moviebanglatv-logo-2.png",Movie Bangla TV
 http://alvetv.com/moviebanglatv/8080/index.m3u8
 
-# Rajdhani Tv
+# Rajdhani TV
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://rajdhani.tv/assets/images/logo-3.png",Rajdhani Tv
 https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 
@@ -164,25 +164,37 @@ http://10.20.80.22/streams/gflixdigital.m3u8
 
 ########## KOLKATA BANGLA ##########
 
-# Star Jalsha
-#EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Star_Jalsha_logo_2023.png/330px-Star_Jalsha_logo_2023.png",Star Jalsha
-http://10.20.80.22/streams/startjalsha.m3u8
+# Star Jalsha HD
+#EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_JALSHA_HD/images/LOGO_HD/LOGO_HD_image.png",Star Jalsha HD
+http://mag.king-4k.cc/C1645263A1D245C/1sFTVBSVCP/63525
+
+# Jalsha Movies HD 
+#EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Jalsha%20Movies%20HD.png",Jalsha Movies HD 
+http://mag.king-4k.cc/C1645263A1D245C/1sFTVBSVCP/63524
+
+# Zee Bangla HD
+#EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png",Zee Bangla HD
+http://mag.king-4k.cc/C1645263A1D245C/1sFTVBSVCP/112571
 
 # Zee Bangla Sonar
 #EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png",Zee Bangla Sonar
-https://stream.ottplus.live/live/zee_bangla_cinema_abr/live/zee_bangla_cinema_720/chunks.m3u8
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/master2.m3u8
 
-# Enterr10 Bangla
-#EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA/images/LOGO_HD/image.png",Enterr10 Bangla
-https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
-
-# Colors Bangla
-#EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_BANGLA/images/LOGO_HD/image.png",Colors Bangla
-https://tvsen5.aynascope.net/u3LkNQ7UHhFX/index.m3u8
+#  Colors Bangla HD
+#EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_BANGLA/images/LOGO_HD/image.png", Colors Bangla HD
+http://mag.king-4k.cc/C1645263A1D245C/1sFTVBSVCP/108781
 
 # Colors Bangla Cinema
 #EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8c/Colors_Bangla_Cinema.png",Colors Bangla Cinema
 http://66.102.126.10:8000/play/a015/index.m3u8
+
+# Sony Aath
+#EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png",Sony Aath
+https://stream.ottplus.live/live/sony_aath_abr/index.m3u8
+
+# Enterr10 Bangla
+#EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA/images/LOGO_HD/image.png",Enterr10 Bangla
+https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 
 # Khushboo Bangla
 #EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/tv/150/150/bnw/Khushboo-Bangla_black.png",Khushboo Bangla
@@ -204,15 +216,15 @@ http://103.253.18.58:8000/play/a00l
 
 # Sony TV
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SET-LOGO-HD.png",Sony TV
-http://englands.store/live/ZNH8U63H5CUQ666/2kpDmwe7AI/1416786.ts
+https://stream.ottplus.live/live/sony_ent_hd_abr/index.m3u8
 
 # Sony SAB
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20SAB%20SD.png",Sony SAB
-http://xtreme-tv.is:18800/live/ksB5UsCT/kfYtsq8/40586.ts
+https://stream.ottplus.bd/live/sub_hd_abr/index.m3u8
 
 # ZEE TV
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Zee_TV_2025.svg/250px-Zee_TV_2025.svg.png",ZEE TV
-https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
+https://stream.ottplus.live/live/zee_tv_hd_abr/index.m3u8
 
 # Zee Anmol TV
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00260HWS.png",Zee Anmol TV
@@ -257,12 +269,21 @@ http://103.253.18.58:8000/play/a017
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://dtil.tmsimg.com/assets/s143817_ld_h15_aa.png",Star Gold Select HD
 http://103.253.18.58:8000/play/a02u
 
-# SONY MAX UK
-#EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_SD.png",SONY MAX UK
-http://a1.media1.london:8080/live/Keith2025/Keith2025/241528.ts
+# SONY MAX
+#EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_SD.png",SONY MAX
+https://stream.ottplus.bd/live/max_hd_abr/live/max_hd_720/chunks.m3u8
 
-# ZEE CINEMA
-#EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/960px-Zee_Cinema_2025.svg.png",ZEE CINEMA
+# SONY MAX 2
+#EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://i.imgur.com/gqUYk6C.png",SONY MAX 2
+https://stream.ottplus.bd/live/max_2_abr/live/max_2_720/chunks.m3u8
+
+# Zee Cinema
+#EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Zee_Cinema_2025.svg",Zee Cinema
+https://stream.ottplus.live/live/zee_cinema_hd_abr/index.m3u8
+
+# Zee Bollywood
+#EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png",Zee Bollywood
+https://stream.ottplus.live/live/zee_bollywood_abr/index.m3u8
 
 # ZEE ANMOL CINEMA
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00260YG8.png",ZEE ANMOL CINEMA
@@ -275,6 +296,10 @@ http://103.175.73.12:8080/live/257/257_0.m3u8
 # Zee Action
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Zee_Action_2025.svg/960px-Zee_Action_2025.svg.png?_=20250608133249",Zee Action
 http://103.175.73.12:8080/live/270/270_0.m3u8
+
+# & Picture
+#EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002FYK4V.png",& Picture
+https://stream.ottplus.bd/live/and_picture_hd_abr/index.m3u8
 
 # Colors Cineplex HD
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX/images/LOGO_HD/image.png",Colors Cineplex HD
@@ -448,7 +473,15 @@ http://116.90.120.157:8000/play/a0i3/index.m3u8
 
 # Sony YAY
 #EXTINF:-1 group-title="Kids" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20YAY.png",Sony YAY
-http://s.rocketdns.info:8080/live/monstercable/Dq6jjknxCr/544127.ts
+https://stream.ottplus.live/live/sony_yay_abr/live/sony_yay_720/chunks.m3u8
+
+# Discovery Kids 
+#EXTINF:-1 group-title="Kids" tvg-logo="https://i.imgur.com/0iNQvoL.png",Discovery Kids 
+https://stream.ottplus.live/live/discovery_kids_abr/index.m3u8
+
+# POGO
+#EXTINF:-1 group-title="Kids" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_POGO/images/LOGO_HD/image.png",POGO
+https://stream.ottplus.live/live/pogo_sd_abr/index.m3u8
 
 # CARTOON NETWORK
 #EXTINF:-1 group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/250px-Cartoon_Network_2010_logo.svg.png",CARTOON NETWORK
@@ -590,6 +623,10 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1713/output/index.m3u8
 # KSA Sunnah TV
 #EXTINF:-1 group-title="Religious" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a7/Saudi_Sunnah_TV_2020.png",KSA Sunnah Tv
 http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8
+
+# Islamic TV
+#EXTINF:-1 group-title="Religious" tvg-logo="https://islamictv.news/frontend_assets/images/logo.png",Islamic TV
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
 
 # Peace TV Bangla
 #EXTINF:-1 group-title="Religious" tvg-logo="https://m1pfxzepyyyj.merlincdn.net/content/6/BJ/169578/logo_50.png",Peace TV Bangla
