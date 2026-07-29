@@ -7,6 +7,10 @@
 #EXTINF:-1 group-title="News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/02/Bangladesh_Television_Logo.svg/250px-Bangladesh_Television_Logo.svg.png",BTV HD
 http://10.20.80.22/streams/btvhd.m3u8
 
+# BTV NEWS
+#EXTINF:-1 group-title="News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/15/BTV_News_Logo.svg/1280px-BTV_News_Logo.svg.png",BTV NEWS
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvbd-office-sg.stream/index.m3u8
+
 # Sangsad Bangladesh Television
 #EXTINF:-1 group-title="News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/Sangsad_Television_Emblem.svg/250px-Sangsad_Television_Emblem.svg.png",Sangsad Bangladesh Television
 https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/1709.m3u8
@@ -54,6 +58,11 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/index.m3u8
 # Ekhon
 #EXTINF:-1 group-title="News" tvg-logo="https://ekhon.tv/logo.png",Ekhon
 https://stream.ottplus.live/live/ekhon_tv_abr/live/ekhon_tv_hd_720/chunks.m3u8
+
+
+
+
+
 
 ########## ENTERTAINMENT ##########
 
@@ -177,6 +186,10 @@ https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://gammaflix.com/assets/images/logo/gammaflix-favicon.png",Gammaflix Digital
 http://10.20.80.22/streams/gflixdigital.m3u8
 
+
+
+
+
 ########## KOLKATA BANGLA ##########
 
 # Star Jalsha HD
@@ -223,6 +236,10 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/in
 #EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/54471bdcba3d403b2efe3dd7950cfa90.png",Tara TV
 https://legitpro.co.in/taratv/taratv/index.m3u8
 
+
+
+
+
 ########## HINDI ENTERTAINMENT ##########
 
 # Star Plus
@@ -242,7 +259,7 @@ https://stream.ottplus.bd/live/sub_hd_abr/index.m3u8
 https://stream.ottplus.live/live/zee_tv_hd_abr/index.m3u8
 
 # Zee Anmol TV
-#EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00260HWS.png",Zee Anmol TV
+#EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00260HWS.png",Zee Anmol TV
 http://103.175.73.12:8080/live/256/256_0.m3u8
 
 # & TV
@@ -264,6 +281,9 @@ http://103.175.73.12:8080/live/13/13_0.m3u8
 # DDNational
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20National.png",DDNational
 https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8
+
+
+
 
 
 ########## HINDI MOVIES ##########
@@ -344,6 +364,10 @@ https://amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv/playlist
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png",B4U Kadak
 https://cdn-2.pishow.tv/live/227/master.m3u8
 
+
+
+
+
 ########## MUSIC ##########
 
 # 9xm
@@ -409,6 +433,10 @@ https://cdn-4.pishow.tv/live/1293/master.m3u8
 # Oscar Movies
 #EXTINF:-1 group-title="Music" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f5/Oscar_movies_bhojpuri.png/revision/latest?cb=20210510102742",Oscar Movies
 https://cdn-4.pishow.tv/live/233/master.m3u8
+
+
+
+
 
 ########## SPORTS ##########
 
@@ -480,6 +508,11 @@ http://fastshare1.com/live/25711345/late8airline/435.ts
 #EXTINF:-1 group-title="Sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5/images/LOGO_HD/image.png",Sony Sports Ten 5 HD
 http://202.70.146.135:8000/play/a09r/index.m3u8
 
+
+
+
+
+
 ########## KIDS ##########
 
 # Nick HD+
@@ -530,6 +563,11 @@ https://nomawnoijl.gpcdn.net/akash/funnyjunior/playlist.m3u8
 #EXTINF:-1 group-title="Kids" tvg-logo="https://cdnhost.akashbd.net/assets/uploads/channels_images/1770007467-26803465.png",Nikki
 https://nomawnoijl.gpcdn.net/akash/nikky/playlist.m3u8
 
+
+
+
+
+
 ########## MOVIES ##########
 
 # Sony One Hits Action
@@ -568,6 +606,10 @@ http://103.213.31.111/HBOHD/index.m3u8
 #EXTINF:-1 group-title="MOVIES" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now_HD.png",Movies Now
 http://10.20.80.22/streams/moviesnow.m3u8
 
+
+
+
+
 ########## INFORMATION ##########
 
 # Discovery HD
@@ -590,9 +632,14 @@ http://103.253.18.58:8000/play/a01l
 #EXTINF:-1 group-title="INFORMATION" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",National Geographic Wild
 http://103.253.18.58:8000/play/a04d
 
-# Travel XP
-#EXTINF:-1 group-title="INFORMATION" tvg-logo="https://images.travelxp.com/images/txpin/general/travelxplogo1.png",Travel XP
-https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
+# Travel XP HD
+#EXTINF:-1 group-title="INFORMATION" tvg-logo="https://images.travelxp.com/images/txpin/general/travelxplogo1.png",Travel XP HD
+http://103.159.180.34:5001/live/562.m3u8
+
+
+
+
+
 
 ########## ENGLISH NEWS ##########
 
@@ -631,6 +678,11 @@ https://d39chvnxm26pgp.cloudfront.net/v1/master/72588bff830dec7b26d7cbbf5f3c2492
 # NHK World
 #EXTINF:-1 group-title="ENGLISH NEWS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/NHK_World-Japan_TV.svg/960px-NHK_World-Japan_TV.svg.png",NHK World
 http://103.175.73.12:8080/live/417/417_0.m3u8
+
+
+
+
+
 
 
 ########## RELIGIOUS ##########
