@@ -21,7 +21,7 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1706/output/index.m3u8
 
 # Somoy TV
 #EXTINF:-1 group-title="News" tvg-logo="https://www.somoynews.tv/icon.png",Somoy TV
-http://103.23.206.189/somoytv/index.m3u8
+http://10.20.80.22/streams/somoy.m3u8
 
 # Ekattor TV HD
 #EXTINF:-1 group-title="News" tvg-logo="https://cdn.ekattorbd.com/contents/themes/public/style/images/logo.png",Ekattor TV HD
@@ -33,7 +33,7 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1704/output/index.m3u8
 
 # Jamuna TV
 #EXTINF:-1 group-title="News" tvg-logo="https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png",Jamuna TV
-https://owrcovcrpy.gpcdn.net/bpk-tv/1701/output/index.m3u8
+http://10.20.80.22/streams/jamuna.m3u8
 
 # Star News 
 #EXTINF:-1 group-title="News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d5/Star_News_Bangladesh_Logo.svg/330px-Star_News_Bangladesh_Logo.svg.png",Star News 
@@ -49,11 +49,11 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1703/output/index.m3u8
 
 # DBC News
 #EXTINF:-1 group-title="News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF_%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9C%E2%80%93%E0%A6%8F%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/250px-%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF_%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9C%E2%80%93%E0%A6%8F%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png",DBC News
-https://owrcovcrpy.gpcdn.net/bpk-tv/1728/output/index.m3u8
+http://10.20.80.22/streams/dbc.m3u8
 
 # Channel 1
 #EXTINF:-1 group-title="News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2_%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/250px-%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2_%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png",Channel 1
-https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/index.m3u8
+http://10.20.80.22/streams/channel-i.m3u8
 
 # Ekhon
 #EXTINF:-1 group-title="News" tvg-logo="https://ekhon.tv/logo.png",Ekhon
@@ -72,7 +72,7 @@ https://tvsen5.aynascope.net/atnbangla/index.m3u8
 
 # NTV 
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/ef/NTV_%28Bangladesh%29_logo.svg/250px-NTV_%28Bangladesh%29_logo.svg.png",NTV
-https://owrcovcrpy.gpcdn.net/bpk-tv/1716/output/index.m3u8
+http://10.20.80.22/streams/ntvhd.m3u8
 
 # BanglaVision
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/1d/Banglavision.svg/120px-Banglavision.svg.png",BanglaVision
@@ -92,7 +92,7 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1723/output/index.m3u8
 
 # Rtv HD
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Rtv_bangladesh.svg/250px-Rtv_bangladesh.svg.png",Rtv HD
-https://tvsen5.aynascope.net/RtvHD/index.m3u8
+http://10.20.80.22/streams/rtv_hd.m3u8
 
 # Desh TV
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/7/76/Desh_TV_logo_2022.png",Desh Tv
@@ -194,7 +194,7 @@ http://10.20.80.22/streams/gflixdigital.m3u8
 
 # Star Jalsha HD
 #EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_JALSHA_HD/images/LOGO_HD/LOGO_HD_image.png",Star Jalsha HD
-http://filex.me:8080/live/3114654477/5787654467/522638.ts
+http://10.20.80.22/streams/startjalsha.m3u8
 
 # Jalsha Movies HD 
 #EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Jalsha%20Movies%20HD.png",Jalsha Movies HD 
@@ -358,7 +358,7 @@ https://cdn-2.pishow.tv/live/1461/master.m3u8
 
 # B4U MOVIES
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/b4u_movies.png",B4U MOVIES
-https://amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv/playlist.m3u8
+http://10.20.80.22/streams/b4u_movies.m3u8
 
 # B4U Kadak
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png",B4U Kadak
@@ -372,15 +372,15 @@ https://cdn-2.pishow.tv/live/227/master.m3u8
 
 # 9xm
 #EXTINF:-1 group-title="Music" tvg-logo="https://www.9xm.in/images/logo.png",9xm
-https://9xjio.wiseplayout.com/9XM/master.m3u8
+http://10.20.80.22/streams/9xm.m3u8
 
 # 9x TASHAN
 #EXTINF:-1 group-title="Music" tvg-logo="https://www.9xtashan.in/wp-content/uploads/2016/04/logo.png",9x TASHAN
-https://cdn-2.pishow.tv/live/1613/master.m3u8
+http://10.20.80.22/streams/9x_tashan.m3u8
 
 # B4U Music
 #EXTINF:-1 group-title="Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/B4U_Music.png",B4U Music
-https://cdn-2.pishow.tv/live/415/master.m3u8
+http://10.20.80.22/streams/b4u_music.m3u8
 
 # ZOOM
 #EXTINF:-1 group-title="Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zoom.png",ZOOM
@@ -420,7 +420,7 @@ https://mcncdndigital.com/balleballetv/index.m3u8
 
 # Sangeet Bangla
 #EXTINF:-1 group-title="Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sangeet_Bangla.png",Sangeet Bangla
-https://cdn-4.pishow.tv/live/1143/master.m3u8
+http://10.20.80.22/streams/sangeet_bangla.m3u8
 
 # Dhoom Music
 #EXTINF:-1 group-title="Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/f875f704e480ab255797fd15a8d0cb14.png",Dhoom Music
@@ -428,7 +428,7 @@ http://103.175.73.12:8080/live/378/378_0.m3u8
 
 # Sangeet Bhojpuri
 #EXTINF:-1 group-title="Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/aa143d8e6edf2615385a5a37ee564464.png",Sangeet Bhojpuri
-https://cdn-4.pishow.tv/live/1293/master.m3u8
+http://10.20.80.22/streams/sangeet_bhojpuri.m3u8
 
 # Oscar Movies
 #EXTINF:-1 group-title="Music" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f5/Oscar_movies_bhojpuri.png/revision/latest?cb=20210510102742",Oscar Movies
