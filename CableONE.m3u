@@ -17,7 +17,7 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/1709.m3u8
 
 # ATN News
 #EXTINF:-1 group-title="News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/18/ATN_News_Logo_without_slogan.svg/250px-ATN_News_Logo_without_slogan.svg.png",ATN News
-https://owrcovcrpy.gpcdn.net/bpk-tv/1706/output/index.m3u8
+http://10.20.80.22/streams/atnnewshd.m3u8
 
 # Somoy TV
 #EXTINF:-1 group-title="News" tvg-logo="https://www.somoynews.tv/icon.png",Somoy TV
@@ -25,7 +25,7 @@ http://10.20.80.22/streams/somoy.m3u8
 
 # Ekattor TV HD
 #EXTINF:-1 group-title="News" tvg-logo="https://cdn.ekattorbd.com/contents/themes/public/style/images/logo.png",Ekattor TV HD
-https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/index.m3u8
+http://10.20.80.22/streams/ekattortvhd.m3u8
 
 # Independent TV
 #EXTINF:-1 group-title="News" tvg-logo="https://cdn.itvbd.net/contents/themes/public/style/images/logo.png",Independent TV
@@ -53,7 +53,7 @@ http://10.20.80.22/streams/dbc.m3u8
 
 # Channel 1
 #EXTINF:-1 group-title="News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2_%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/250px-%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2_%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png",Channel 1
-http://10.20.80.22/streams/channel-i.m3u8
+http://10.20.80.22/streams/chnnel1hd.m3u8
 
 # Ekhon
 #EXTINF:-1 group-title="News" tvg-logo="https://ekhon.tv/logo.png",Ekhon
@@ -76,7 +76,7 @@ http://10.20.80.22/streams/ntvhd.m3u8
 
 # BanglaVision
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/1d/Banglavision.svg/120px-Banglavision.svg.png",BanglaVision
-https://owrcovcrpy.gpcdn.net/bpk-tv/1715/output/index.m3u8
+http://10.20.80.22/streams/banglavision.m3u8
 
 # Boishakhi TV
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/c7/Boishakhi_TV_logo.svg/250px-Boishakhi_TV_logo.svg.png",Boishakhi TV
@@ -88,7 +88,7 @@ http://10.20.80.22/streams/ekusheyhd.m3u8
 
 # Channel i
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://www.channelionline.com/wp-content/uploads/2024/04/channel-i-logo-1.png",Channel i
-https://owrcovcrpy.gpcdn.net/bpk-tv/1723/output/index.m3u8
+http://10.20.80.22/streams/channel-i.m3u8
 
 # Rtv HD
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Rtv_bangladesh.svg/250px-Rtv_bangladesh.svg.png",Rtv HD
@@ -144,7 +144,7 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 
 # Channel S
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Channel_S_Official_LOGO.png",Channel S
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
+http://10.20.80.22/streams/chan-s.m3u8
 
 # Ananda TV
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://anandatv.tv/wp-content/uploads/2023/08/cropped-Atv_Web_Logo.jpg", Ananda TV
@@ -226,7 +226,7 @@ https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3
 
 # Khushboo Bangla
 #EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/tv/150/150/bnw/Khushboo-Bangla_black.png",Khushboo Bangla
-https://cdn-4.pishow.tv/live/1473/master.m3u8
+http://10.20.80.22/streams/khusboo.m3u8
 
 # DD Bangla
 #EXTINF:-1 group-title="KOLKATA BANGLA" tvg-logo="https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png",DD Bangla
@@ -272,7 +272,7 @@ http://xtreme-tv.is:18800/live/ksB5UsCT/kfYtsq8/40443.ts
 
 # Dangal
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/b/bf/DangalTVLogo.png/250px-DangalTVLogo.png",Dangal
-https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+http://10.20.80.22/streams/dangal.m3u8
 
 # Big Magic
 #EXTINF:-1 group-title="HINDI ENTERTAINMENT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Big_Magic_2025_Logo.png/250px-Big_Magic_2025_Logo.png",Big Magic
@@ -346,15 +346,15 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywoo
 
 # Goldmines
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png",Goldmines
-https://cdn-2.pishow.tv/live/1459/master.m3u8
+http://10.20.80.22/streams/gold_mines.m3u8
 
 # Goldmines Bollywood
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://i.imgur.com/6mNQ9mM.png",Goldmines Bollywood
-http://103.175.73.12:8080/live/52/52_0.m3u8
+http://10.20.80.22/streams/goldmines_bollywood.m3u8
 
 # Goldmines Movies
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://dtil.tmsimg.com/assets/s142881_ld_h15_aa.png",Goldmines Movies
-https://cdn-2.pishow.tv/live/1461/master.m3u8
+http://10.20.80.22/streams/goldmines_movies.m3u8
 
 # B4U MOVIES
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/b4u_movies.png",B4U MOVIES
@@ -362,7 +362,7 @@ http://10.20.80.22/streams/b4u_movies.m3u8
 
 # B4U Kadak
 #EXTINF:-1 group-title="HINDI MOVIES" tvg-logo="https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png",B4U Kadak
-https://cdn-2.pishow.tv/live/227/master.m3u8
+http://10.20.80.22/streams/b4u_kadak.m3u8
 
 
 
@@ -442,7 +442,7 @@ https://cdn-4.pishow.tv/live/233/master.m3u8
 
 # T Sports HD
 #EXTINF:-1 group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/250px-T_Sports_logo.svg.png",T Sports HD
-http://103.23.206.189/ts-portbd/index.m3u8
+http://10.20.80.22/streams/ptv.m3u8
 
 # Star Select 1
 #EXTINF:-1 group-title="Sports" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/37/Star-sports-select-1.png",Star Select 1
@@ -594,7 +594,7 @@ http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 
 # HBO
 #EXTINF:-1 group-title="MOVIES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/1280px-HBO_logo.svg.png",HBO
-http://103.213.31.111/HBOHD/index.m3u8
+http://10.20.80.22/streams/hbo.m3u8
 
 # Movies Now
 #EXTINF:-1 group-title="MOVIES" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now_HD.png",Movies Now
@@ -624,7 +624,7 @@ http://103.253.18.58:8000/play/a01l
 
 # National Geographic Wild
 #EXTINF:-1 group-title="INFORMATION" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",National Geographic Wild
-http://103.253.18.58:8000/play/a04d
+http://10.20.80.22/streams/wild.m3u8
 
 # Travel XP HD
 #EXTINF:-1 group-title="INFORMATION" tvg-logo="https://images.travelxp.com/images/txpin/general/travelxplogo1.png",Travel XP HD
